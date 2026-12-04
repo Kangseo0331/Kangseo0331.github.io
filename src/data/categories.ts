@@ -26,13 +26,13 @@ export const categories : Category[] = [
     description: "Technical notes & tutorials",
   },
 	  {
-    id: "papersconfereces",
+    id: "papers",
     number: 5,
     title: "Papers / Conferences",
     description: "Proejcts, programming, implementation",
   },
 	  {
-    id: "competitionscertificateions",
+    id: "competition",
     number: 6,
     title: "Competitons / Certifications",
     description: "Research & insights",
