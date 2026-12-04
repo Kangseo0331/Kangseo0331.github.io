@@ -95,8 +95,8 @@ EIP-1559(Type 2)는 같은 해 8월 London 업그레이드에서 적용됐으며
 - `amount`: 전송하는 ETH의 양
 - `data`: 추가 데이터
 - `access_list`: Transaction 실행 과정에서 접근할 주소와 Storage Key 목록
-- signature_y_parity: 서명에서 공개키를 복구할 때 쓰는 y 좌표의 홀짝 값 (0 또는 1)
-- signature_r, signature_s: ECDSA 서명값
+- `signature_y_parity`: 서명에서 공개키를 복구할 때 쓰는 y 좌표의 홀짝 값 (0 또는 1)
+- `signature_r`, `signature_s`: ECDSA 서명값
 
 **Legacy Transaction과 Type 2 Transaction의 차이**
 
