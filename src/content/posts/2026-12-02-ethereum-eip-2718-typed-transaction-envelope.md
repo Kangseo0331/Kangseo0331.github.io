@@ -74,9 +74,8 @@ Transaction Payload는 Transaction Type에 따라 해석되는 실제 데이터
 
 ### 3-3. 실제 적용 사례: EIP-1559
 
-EIP-2718의 대표적인 활용 사례는 EIP-1559
-
-EIP-1559는 EIP-2718의 Typed Transaction 구조를 활용하여 Type 2 Transaction 정의
+EIP-2718의 Typed Transaction 구조는 2021년 4월 Berlin 업그레이드에서 도입됐고, 이때 첫 활용 사례인 EIP-2930(Type 1, 0x01)이 접근할 주소와 Storage Key를 미리 적는 Access List 방식을 추가했다. 
+EIP-1559(Type 2, 0x02)는 그 뒤 2021년 8월 London 업그레이드에서 적용된 사례로, Access List를 포함하면서 Base Fee와 Priority Fee 기반의 수수료 방식을 도입했다.
 
 **Type 2 Transaction의 구조**
 
