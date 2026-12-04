@@ -108,6 +108,13 @@ Coverage-guided Fuzzing은 Mutation-based Fuzzing과 함께 사용되는 경우�
 - Instrumentation을 통해 프로그램의 실행 경로 정보 수집
 - 기존 입력값을 변형하고 새로운 Coverage를 발견한 입력값을 Corpus에 추가하는 방식
 
+*Instrumentation: 프로그램의 실행 과정에서 어떤 일이 일어나는지 확인할 수 있도록 프로그램 코드나 실행 파일에 추가적으로 코드를 삽입하거나 실행환경을 설정하는 것
+- 특히 그레이 박스에서 역할이 두드러짐 
+- 주요 기능
+    - 분기마다 추적 코드를 심기
+    - 어떤 코드 블록과 분기가 실행되었는지 실시간으로 기록해 퍼저에 전달
+
+
 **주요 특징**
 
 - Coverage-guided Mutation 지원
