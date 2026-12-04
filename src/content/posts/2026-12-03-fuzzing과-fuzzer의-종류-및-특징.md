@@ -168,10 +168,13 @@ Coverage-guided Fuzzing은 Mutation-based Fuzzing과 함께 사용되는 경우�
 | 구분 | AFL++ | Jackalope | libFuzzer |
 |---|---|---|---|
 | 주요 방식 | Coverage-guided | Coverage-guided | Coverage-guided |
-| 실행 방식 | 별도 Target 실행 등 | Binary Instrumentation 기반 | In-process |
+| 실행 방식 | Fork server | 별도 Target 프로세스 | In-process |
+| 계측 방식 | 컴파일 타임 계측 | TinyInst 기반 동적 Binary 계측 | 컴파일 타임 계측 |
 | 주요 대상 | Source Code 및 Binary 등 | Binary | 특정 함수 및 Library |
 | 주요 특징 | 다양한 Instrumentation과 Mutation | Binary Fuzzing 및 Customization | 함수 단위 Fuzzing |
 | 주요 환경 | 여러 운영체제 및 Instrumentation 환경 | Windows, macOS, Linux, Android | LLVM 기반 개발 환경 |
+
+*TinyInst : 소스코드 없이 실행 파일에서 어느 코드가 실행됐는지 확인하는 도구
 
 ### 차이점 정리
 
