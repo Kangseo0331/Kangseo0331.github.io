@@ -80,21 +80,24 @@ EIP-1559는 EIP-2718의 Typed Transaction 구조를 활용하여 Type 2 Transact
 
 **Type 2 Transaction의 구조**
 
-`0x02 || rlp([chain_id, nonce, max_priority_fee_per_gas, max_fee_per_gas, gas_limit, destination, amount, data, access_list, signature])`
+`0x02 || rlp([chain_id, nonce, max_priority_fee_per_gas, max_fee_per_gas, gas_limit, destination, amount, data, access_list, signature_y_parity, signature_r, signature_s])`
+
+
 
 **주요 필드**
 
 - `0x02`: EIP-1559 방식의 Transaction을 나타내는 Type 값
 - `chain_id`: Transaction이 속한 네트워크 식별자
 - `nonce`: 계정의 Transaction 순서
-- `max_priority_fee_per_gas`: 최대 Priority Fee
-- `max_fee_per_gas`: 최대 Gas Fee
+- `max_priority_fee_per_gas`: gas 당 최대 Priority Fee
+- `max_fee_per_gas`: gas 당 지불할 최대 금액
 - `gas_limit`: 사용할 수 있는 최대 Gas 양
 - `destination`: 수신 주소
 - `amount`: 전송하는 ETH의 양
 - `data`: 추가 데이터
 - `access_list`: Transaction 실행 과정에서 접근할 주소와 Storage Key 목록
-- `signature`: Transaction 서명 정보
+- signature_y_parity: 서명에서 공개키를 복구할 때 쓰는 y 좌표의 홀짝 값 (0 또는 1)
+- signature_r, signature_s: ECDSA 서명값
 
 **Legacy Transaction과 Type 2 Transaction의 차이**
 
