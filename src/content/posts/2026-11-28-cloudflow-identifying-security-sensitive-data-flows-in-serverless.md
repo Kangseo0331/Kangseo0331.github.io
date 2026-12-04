@@ -11,14 +11,17 @@ category: papers
 - https://www.usenix.org/conference/usenixsecurity25/presentation/raffa
 
 ---
+## 0. 논문을 선택한 이유
+
+최근에 개발에 대해 공부하면서 배포까지 경험할 기회가 있었다. 말로만 듣던 클라우드를 처음 경험해보았는데, 로컬이 아닌 곳에서 직접 만든 것을 띄우고 실행시킬 수 있다는 것이 굉장히 신기하게 다가왔다. 여기에는 어떤 보안 요소가 필요할지 궁금증이 생겨 논문을 선택하였다. 
 
 ## 1. 문제 의식
 
 ### 1.1 문제의 배경
 
-최근 Cloud Computing 환경에서는 개발자가 직접 서버를 구축하고 관리하는 대신, 클라우드 제공자가 인프라를 관리하는 Serverless Computing 방식이 널리 활용되고 있음
+최근 Cloud Computing 환경에서는 개발자가 직접 서버를 구축하고 관리하는 대신, 클라우드 제공자가 인프라를 관리하는 Serverless Computing 방식이 널리 활용됨
 
-Serverless 환경에서는 개발자가 서버의 Provisioning, Scaling, Maintenance 등의 작업을 직접 처리하지 않고 애플리케이션의 비즈니스 로직에 집중할 수 있음
+Serverless 환경에서는 개발자가 서버의 Provisioning, Scaling, Maintenance 등의 작업을 직접 처리하지 않고 애플리케이션의 비즈니스 로직에 집중 가능
 
 > **Serverless와 FaaS**
 >
